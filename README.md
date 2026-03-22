@@ -55,7 +55,7 @@ From Minecraft redstone contraptions to Arduino sensors to full-stack web apps, 
 
 | Project | Description |
 |---|---|
-| [🏎️ F1 Live Dashboard](https://github.com/lukkesa/f1-stats) | Real-time F1 race data — HTML/CSS/JS, powered by OpenF1 API |
+| [3D MPU6050](https://github.com/lukkesa/3d-mpu6050) |
 
 ---
 
