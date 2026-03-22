@@ -55,7 +55,7 @@ From Minecraft redstone contraptions to Arduino sensors to full-stack web apps, 
 
 | Project | Description |
 |---|---|
-| [3D MPU6050](https://github.com/lukkesa/3d-mpu6050) |
+| [3D MPU6050](https://github.com/lukkesa/3d-mpu6050) |MPU6050 STL VIEWER|
 
 ---
 
