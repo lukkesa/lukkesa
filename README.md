@@ -25,7 +25,6 @@ I build things — sometimes they work on the first try, usually not.
 From Minecraft redstone contraptions to Arduino sensors to full-stack web apps, if it involves code or electronics, I'm probably already knee-deep in it.
 
 - 🔧 &nbsp;Currently tinkering with **Arduino** and IoT projects
-- 🎮 &nbsp;Minecraft nerd — redstone, mods, and the occasional server
 - 🌐 &nbsp;Building web stuff with **HTML / CSS / JS**
 - 🌱 &nbsp;Always learning something new
 - ⚡ &nbsp;Fun fact: my desk has more USB hubs than a server rack
