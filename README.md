@@ -11,7 +11,7 @@
 
 **💻 Developer & maker**
 
-*Minecraft · Arduino · Tech projects · Always tinkering 🌱*
+*Arduino · Tech projects · Always tinkering 🌱*
 
 </div>
 
